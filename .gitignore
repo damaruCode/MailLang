@@ -1,0 +1,37 @@
+# Coq/Rocq build artifacts
+*.vo
+*.vok
+*.vos
+*.glob
+*.aux
+.*.aux
+*.cache
+.lia.cache
+.nia.cache
+.csdp.cache
+
+# Generated makefiles
+Makefile.coq
+Makefile.coq.conf
+.Makefile.coq.d
+*.d
+
+# Coq IDE / editor files
+.coq-native/
+*.v.crashcoqide
+.#*
+*~
+\#*\#
+
+# Nix
+result
+result-*
+.direnv/
+
+# OCaml artifacts (plugins, native compilation)
+*.cmi
+*.cmo
+*.cmx
+*.cmxs
+*.o
+*.native

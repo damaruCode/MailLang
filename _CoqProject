@@ -1,0 +1,10 @@
+-Q theories MailLang
+
+theories/lang.v
+theories/metatheory.v
+theories/lifting.v
+theories/notation.v
+theories/proofmode.v
+theories/derived_laws.v
+theories/proof.v
+theories/adequacy.v
